@@ -1,0 +1,8 @@
+# Demo mode: indexing is disabled until owner approves public launch.
+# For production launch, replace with:
+# User-agent: *
+# Allow: /
+# Sitemap: https://your-approved-domain.example/sitemap.xml
+
+User-agent: *
+Disallow: /
