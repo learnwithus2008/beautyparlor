@@ -12,7 +12,7 @@ export default function Reviews() {
   return (
     <>
       <SEO
-        title="Customer Reviews | Glory Beauty Studio, Balanagar Hyderabad"
+        title="Customer Reviews | Brand Name, Balanagar Hyderabad"
         description="View the publicly listed Google rating snapshot for Glory Beauty Studio in Balanagar, Hyderabad and read genuine customer feedback directly on Google."
         path="/reviews"
       />

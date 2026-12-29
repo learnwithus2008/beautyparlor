@@ -12,7 +12,7 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact & Location | Glory Beauty Studio, Balanagar Hyderabad"
+        title="Contact & Location | Brand Name, Balanagar Hyderabad"
         description="Find Glory Beauty Studio at 6-94, Raju Colony, Balanagar, Hyderabad. Call +91 90103 83822, check listed opening hours, or view directions on Google Maps."
         path="/contact"
         includeLocalBusinessSchema

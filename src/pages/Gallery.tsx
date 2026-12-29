@@ -28,7 +28,7 @@ export default function Gallery() {
   return (
     <>
       <SEO
-        title="Gallery | Glory Beauty Studio, Balanagar Hyderabad"
+        title="Gallery | Brand Name, Balanagar Hyderabad"
         description="Browse the visual moodboard for Glory Beauty Studio in Balanagar, Hyderabad featuring hair care, skin care, makeup, and studio atmosphere inspiration."
         path="/gallery"
       />

@@ -11,7 +11,7 @@ export default function Appointment() {
   return (
     <>
       <SEO
-        title="Request an Appointment | Glory Beauty Studio, Balanagar"
+        title="Request an Appointment | Brand Name, Balanagar"
         description="Request an appointment enquiry at Glory Beauty Studio in Balanagar, Hyderabad. Choose your service, preferred date, and time window."
         path="/appointment"
       />

@@ -5,7 +5,7 @@ export default function PrivacyPolicy() {
   return (
     <>
       <SEO
-        title="Privacy Policy | Glory Beauty Studio"
+        title="Privacy Policy | Brand Name"
         description="Read the privacy and demo data handling notice for the Glory Beauty Studio website proposal."
         path="/privacy-policy"
       />

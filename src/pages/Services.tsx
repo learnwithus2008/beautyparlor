@@ -29,7 +29,7 @@ export default function Services() {
   return (
     <>
       <SEO
-        title="Services | Glory Beauty Studio, Balanagar Hyderabad"
+        title="Services | Brand Name, Balanagar Hyderabad"
         description="Explore haircut and hair care enquiries, facial clean-ups, eyebrow grooming, and proposed beauty services at Glory Beauty Studio in Balanagar."
         path="/services"
       />

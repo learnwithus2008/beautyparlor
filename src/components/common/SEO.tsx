@@ -55,7 +55,7 @@ export function SEO({
 
     // Open Graph
     upsertMeta('meta[property="og:type"]', 'property', 'og:type', 'website');
-    upsertMeta('meta[property="og:site_name"]', 'property', 'og:site_name', businessConfig.displayName);
+    upsertMeta('meta[property="og:site_name"]', 'property', 'og:site_name', 'Brand Name');
     upsertMeta('meta[property="og:title"]', 'property', 'og:title', title);
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', description);
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);

@@ -60,7 +60,7 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Glory Beauty Studio | Beauty Salon in Balanagar, Hyderabad"
+        title="Brand Name | Beauty Salon in Balanagar, Hyderabad"
         description="Visit Glory Beauty Studio in Balanagar, Hyderabad. Explore beauty, hair and grooming services, check studio timings and request your next appointment."
         path="/"
         includeLocalBusinessSchema

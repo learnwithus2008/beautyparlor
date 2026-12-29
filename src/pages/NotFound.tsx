@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <>
       <SEO
-        title="Page Not Found | Glory Beauty Studio"
+        title="Page Not Found | Brand Name"
         description="The page you were looking for could not be found."
         path="/404"
         noIndex

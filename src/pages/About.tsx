@@ -40,7 +40,7 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About Us | Glory Beauty Studio, Balanagar Hyderabad"
+        title="About Us | Brand Name, Balanagar Hyderabad"
         description="Learn more about Glory Beauty Studio in Raju Colony, Balanagar, Hyderabad—a welcoming neighbourhood beauty studio built around everyday care."
         path="/about"
       />
