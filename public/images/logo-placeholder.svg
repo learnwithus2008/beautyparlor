@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Logo placeholder">
+  <rect x="2" y="2" width="116" height="116" rx="28" fill="#F5E8E5" stroke="#C5A46D" stroke-width="2" />
+  <rect x="14" y="14" width="92" height="92" rx="20" fill="none" stroke="#E8C9C3" stroke-width="1.5" stroke-dasharray="5 4" />
+  <text
+    x="60"
+    y="65"
+    text-anchor="middle"
+    font-family="Manrope, Arial, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="3"
+    fill="#702F45"
+  >
+    LOGO
+  </text>
+</svg>
